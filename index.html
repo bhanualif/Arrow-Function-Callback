@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow function vs function biasa</title>
+</head>
+<body>
+  <button id="btnArrow">Coba Arrow Function</button>
+  <button id="btnNormal">Coba Function Biasa</button>
+
+  <script>
+    const btnArrow = document.getElementById('btnArrow');
+    const btnNormal = document.getElementById('btnNormal');
+
+    // ❌ Arrow Function
+    btnArrow.addEventListener('click', () => {
+      console.log('Arrow Function → this.id =', this.id);
+      alert('Arrow Function → this.id = ' + this.id);
+    });
+
+    // ✅ Function Biasa
+    btnNormal.addEventListener('click', function() {
+      console.log('Function Biasa → this.id =', this.id);
+      alert('Function Biasa → this.id = ' + this.id);
+    });
+  </script>
+</body>
+</html>
